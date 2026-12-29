@@ -8,7 +8,7 @@ A data story told with **Matplotlib and Seaborn**: 8 insight-driven charts and a
 
 **Notebook:** [`Task3_Data_Visualization.ipynb`](Task3_Data_Visualization.ipynb)
 
-![Dashboard](figures/01_dashboard.png)
+![Dashboard](figures/00_dashboard.png)
 
 ## The data story
 * **Context:** a winery checks which of three cultivars a wine belongs to with a 13-measurement lab panel (178 reference wines). Each extra test costs time and money.
