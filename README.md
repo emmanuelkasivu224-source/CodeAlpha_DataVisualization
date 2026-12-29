@@ -45,7 +45,7 @@ A data story told with **Matplotlib and Seaborn**: 8 insight-driven charts and a
 ```
 CodeAlpha_DataVisualization/
 ├── README.md                              <- you are here
-├── Task3_Data_Visualization_Wine.ipynb    <- the full notebook (32 cells, saved with outputs)
+├── Task3_Data_Visualization.ipynb    <- the full notebook (32 cells, saved with outputs)
 ├── LICENSE
 ├── requirements.txt                       <- Python libraries needed
 ├── run_all.py                             <- re-runs the notebook and the checks with one command
@@ -67,7 +67,7 @@ CodeAlpha_DataVisualization/
 
 **Option B: run locally** (Python 3.10 or newer recommended)
 ```bash
-git clone https://github.com/<your-username>/CodeAlpha_DataVisualization.git
+git clone https://github.com/<emmanuelkasivu224-source>/CodeAlpha_DataVisualization.git
 cd CodeAlpha_DataVisualization
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
@@ -83,7 +83,7 @@ This executes the notebook, rewrites every figure and table, and runs the reposi
 
 **Option D: Google Colab.** Open the notebook from GitHub in Colab (File > Open notebook > GitHub tab), then run this in the first cell and continue with the rest:
 ```python
-!git clone https://github.com/<your-username>/CodeAlpha_DataVisualization.git
+!git clone https://github.com/<emmanuelkasivu224-source>/CodeAlpha_DataVisualization.git
 %cd CodeAlpha_DataVisualization
 !pip install -q -r requirements.txt
 ```
